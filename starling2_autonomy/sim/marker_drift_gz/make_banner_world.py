@@ -192,7 +192,7 @@ def main():
     p.add_argument("--z", type=float, default=0.65, help="하단열 태그 중심 높이 m. 2026-11-10 실측 0.65 (상단 0.75 / 하단 0.55); 비행 고도는 0.6")
     p.add_argument("--upper", action="store_true", help="상단열(조건 C)도 만든다")
     p.add_argument("--upper-ids", default="0-9", help="상단열 ID. 2026-11-10 실험장: 하단열과 같은 0~9 (높이로만 구분)")
-    p.add_argument("--upper-z", type=float, default=2.00)
+    p.add_argument("--upper-z", type=float, default=2.02, help="상단열 태그 중심 높이 m. 2026-11-24 실측 2.02 (하단 1.92 / 상단 2.12); 비행 고도는 2.0")
     p.add_argument("--banner-h", type=float, default=0.50, help="현수막 높이 m (실물 50 cm)")
     p.add_argument("--banner-margin", type=float, default=0.25, help="양 끝 태그 바깥 여유 m")
     args = p.parse_args()
